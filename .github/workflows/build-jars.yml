@@ -1,0 +1,47 @@
+name: Build jars
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build Fabric jars
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 25
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Build all version jars
+        shell: pwsh
+        run: .\scripts\build-all.ps1
+
+      - name: Build Modrinth grouped jars
+        shell: pwsh
+        run: .\scripts\build-modrinth.ps1
+
+      - name: Upload individual jars
+        uses: actions/upload-artifact@v4
+        with:
+          name: rename-tag-all-jars
+          path: dist/*.jar
+          if-no-files-found: error
+
+      - name: Upload Modrinth jars
+        uses: actions/upload-artifact@v4
+        with:
+          name: rename-tag-modrinth-jars
+          path: dist-modrinth/*.jar
+          if-no-files-found: error

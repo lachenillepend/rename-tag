@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "fr.lachenillepend.renametag.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"AnvilScreenHandlerMixin",
+		"ForgingScreenHandlerAccessor",
+		"ForgingScreenHandlerMixin"
+	],
+	"client": [
+		"client.AnvilScreenBulkRenameMixin",
+		"client.KeyBindingAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

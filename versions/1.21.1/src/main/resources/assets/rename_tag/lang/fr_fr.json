@@ -1,0 +1,10 @@
+{
+	"key.category.rename_tag.main": "Rename Tag",
+	"key.rename_tag.bulk_rename": "Renommage en masse dans l'enclume",
+	"button.rename_tag.bulk_on": "Bulk : ON",
+	"button.rename_tag.bulk_off": "Bulk : OFF",
+	"message.rename_tag.not_enough_xp": "Le renommage en masse concerne %s stack(s), donc %s niveaux d'XP.",
+	"message.rename_tag.bulk_success": "%s stack(s) renomme(s) en masse.",
+	"message.rename_tag.bulk_out_of_xp": "%s stack(s) renomme(s), puis l'XP a manque.",
+	"message.rename_tag.bulk_anvil_broke": "%s stack(s) renomme(s), puis l'enclume s'est cassee."
+}

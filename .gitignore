@@ -1,0 +1,35 @@
+# Gradle
+.gradle/
+**/.gradle/
+build/
+**/build/
+
+# Minecraft/Fabric dev runtime
+run/
+**/run/
+
+# Generated jars
+dist/
+dist-modrinth/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+out/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and crash reports
+*.log
+crash-reports/
+logs/
+
+# Local env
+.env
+.env.*

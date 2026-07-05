@@ -1,0 +1,10 @@
+{
+	"key.category.rename_tag.main": "Rename Tag",
+	"key.rename_tag.bulk_rename": "Bulk rename in anvil",
+	"button.rename_tag.bulk_on": "Bulk: ON",
+	"button.rename_tag.bulk_off": "Bulk: OFF",
+	"message.rename_tag.not_enough_xp": "Bulk rename needs %s stack(s), so %s XP levels.",
+	"message.rename_tag.bulk_success": "Bulk renamed %s stack(s).",
+	"message.rename_tag.bulk_out_of_xp": "Bulk renamed %s stack(s), then XP ran out.",
+	"message.rename_tag.bulk_anvil_broke": "Bulk renamed %s stack(s), then the anvil broke."
+}
