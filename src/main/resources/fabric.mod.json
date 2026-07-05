@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "rename_tag",
+	"version": "${version}",
+	"name": "Rename Tag",
+	"description": "Rename whole containers with an anvil-like XP and anvil durability cost.",
+	"authors": [
+		"LaChenillePend"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/rename_tag/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"fr.lachenillepend.renametag.RenameTagMod"
+		],
+		"client": [
+			"fr.lachenillepend.renametag.client.RenameTagClient"
+		]
+	},
+	"mixins": [
+		"rename_tag.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "${minecraft_dependency}",
+		"fabric-api": "*",
+		"java": ">=21"
+	}
+}
